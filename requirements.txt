@@ -1,0 +1,8 @@
+streamlit>=1.38
+transformers>=4.40
+sentence-transformers
+faiss-cpu
+PyPDF2
+python-docx
+huggingface-hub
+groq
